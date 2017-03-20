@@ -1,6 +1,6 @@
 # Welcome to the wiki!
 
-Please see the relevant sections below.
+Please see the relevant sections below. Please note, we recommend that you collapse GitHub's automatic "Pages" sidebar on the right, and instead use our own sidebar to navigate through the wiki - there are a lot of pages that do not deserve to be in the navigation list!
 
 # About TransmissibiltyEsimator
 
