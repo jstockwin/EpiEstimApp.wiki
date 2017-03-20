@@ -12,7 +12,7 @@ http://shiny.jakestockwin.co.uk
 
 # Using TransmissibilityEstimator
 
-TODO
+See our [documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Documentation) and [interactive documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation) pages.
 
 # Issues
 
