@@ -12,6 +12,8 @@ TODO
 
 ## What Next?
 
-TODO
+Once you've filled in all your inputs as described above, click "Next" in the app, and also click the relevant link below to move to the next page of the interactive documentation.
+- If you selected `Raw exposure data` [click here](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-8.2)  
+- If you selected `SI posterior sample` [click here](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-8.3)
 
 [<-- Click here to go back a step](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-6.1)

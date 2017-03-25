@@ -12,6 +12,6 @@ TODO
 
 ## What Next?
 
-TODO
+Once you've filled in all your inputs as described above, click "Go" in the app.
 
 [<-- Click here to go back a step](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-8.5)
