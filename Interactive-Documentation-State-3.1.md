@@ -8,7 +8,8 @@
 
 ## Input Documentation
 
-TODO
+### Do  you have data about which cases are imported?
+(TODO - description of imported cases. Stress here that you need a data file about it?)
 
 ## What Next?
 

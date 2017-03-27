@@ -17,7 +17,7 @@ You should fill in the correct separator and quote for your file.
 `1, 2, 3, 4` has a comma as a separator and no quote, whereas `"1";"2";"3";"4"` has a semicolon as a separator and uses double quotes.
 
 ### Choose the width of the sliding time window for R estimation
-Choose a width.
+Choose a width. (TODO - expand)
 
 ## What Next?
 

@@ -8,7 +8,8 @@
 
 ## Input Documentation
 
-TODO
+### Choose your datasets
+Choose from the list of pre-loaded datasets. (TODO - link to datasets page)
 
 ## What Next?
 

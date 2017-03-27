@@ -8,7 +8,9 @@
 
 ## Input Documentation
 
-TODO
+### Choose your serial interval distribution
+
+Choose from the list of distributions.
 
 ## What Next?
 

@@ -8,7 +8,22 @@
 
 ## Input Documentation
 
-TODO
+### Choose your serial interval distribution
+
+Choose a distribution
+### Choose the posterior sample size (n1)
+
+### Choose the number of iterations used as MCMC burnin
+
+### Choose MCMC thin parameter
+Thin-1 of thin iterations will be discarded to produce the posterior sample.
+
+### Choose n2
+The posterior sample size to be drawn for R for each SI distribution sampled
+
+### Choosing your own initialisation parameters
+
+Click the link, then input your parameters. (TODO, expand)
 
 ## What Next?
 

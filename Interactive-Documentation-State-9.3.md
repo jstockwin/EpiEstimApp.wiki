@@ -8,7 +8,9 @@
 
 ## Input Documentation
 
-TODO
+### Choose your SI.Distr dataset
+
+Select which dataset you'd like to use.
 
 ## What Next?
 

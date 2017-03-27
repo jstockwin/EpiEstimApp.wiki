@@ -8,7 +8,14 @@
 
 ## Input Documentation
 
-TODO
+### Choose an imported data file to upload
+
+Choose a file to upload from your computer containing imported cases data. Accepted file types are comma-separated values (csv), tab-separated values (tsv), and plain text (txt) files. Please click here for a description of what your file should contain (TODO).
+
+If your file has headers (i.e. the first row is not raw data), ensure you tick the `header` option.
+
+You should fill in the correct separator and quote for your file.
+`1, 2, 3, 4` has a comma as a separator and no quote, whereas `"1";"2";"3";"4"` has a semicolon as a separator and uses double quotes.
 
 ## What Next?
 

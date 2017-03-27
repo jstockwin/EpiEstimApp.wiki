@@ -8,7 +8,8 @@
 
 ## Input Documentation
 
-TODO
+### Do you have raw exposure data or a SI posterior sample to upload?
+(TODO - description)
 
 ## What Next?
 

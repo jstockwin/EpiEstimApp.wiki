@@ -8,7 +8,11 @@
 
 ## Input Documentation
 
-TODO
+### Choose your datasets
+Choose from the list of pre-loaded datasets. (TODO - link to datasets page)
+
+### Choose the width of the sliding time window for R estimation
+Choose a width. (TODO - expand)
 
 ## What Next?
 
