@@ -9,7 +9,7 @@
 ## Input Documentation
 
 ### Parametric or Non-Parametric SI
-TODO - description
+If you choose parametric then you will be asked to specify the mean and standard deviation of the serial interval. If you choose non-parametric then you will be asked to upload a file (or choose a pre-loaded data file) giving the discrete distribution of the serial interval. 
 
 ## What Next?
 
