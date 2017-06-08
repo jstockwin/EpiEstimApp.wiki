@@ -10,11 +10,11 @@
 
 ### Mean.SI
 
-TODO
+Positive real giving the mean serial interval
 
 ### Std.SI
 
-TODO
+Positive real giving the standard deviation of the serial interval
 
 ## What Next?
 
