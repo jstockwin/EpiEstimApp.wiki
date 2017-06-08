@@ -4,7 +4,7 @@
 
 ## What you should see
 
-![State 9.2](https://github.com/jstockwin/TransmissibilityEstimator/wiki/images/State9.2.JPG)
+![State 9.2](https://github.com/jstockwin/TransmissibilityEstimator/wiki/images/State9.2.png)
 
 ## Input Documentation
 

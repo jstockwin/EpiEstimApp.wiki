@@ -2,7 +2,7 @@
 
 ## What you should see
 
-![State 1.1](https://github.com/jstockwin/TransmissibilityEstimator/wiki/images/State1.1.JPG)
+![State 1.1](https://github.com/jstockwin/TransmissibilityEstimator/wiki/images/State1.1.png)
 
 This is the first page you will land on when loading the app. Wait for the progress bar to change from `initialising...` to `ready` (which may take a good few seconds).
 
