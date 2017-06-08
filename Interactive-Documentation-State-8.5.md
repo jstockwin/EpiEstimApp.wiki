@@ -10,7 +10,7 @@
 
 ### Would you like to use an external file containing the SI distribution, or a pre-loaded SI distribution?
 
-TODO
+If you have your own data then click "External file", otherwise click "pre-loaded".
 
 ## What Next?
 
