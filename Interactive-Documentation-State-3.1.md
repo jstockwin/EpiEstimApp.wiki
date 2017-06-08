@@ -8,8 +8,8 @@
 
 ## Input Documentation
 
-### Do  you have data about which cases are imported?
-(TODO - description of imported cases. Stress here that you need a data file about it?)
+### Do you have data about which cases are imported?
+On the previous page you uploaded a file containing the total number of cases at each time step. If you know which of these cases are imported (i.e. which ones come from external factors) then click Yes to upload a data file with the number of imported cases. If you select no, the app will assume only the very first case was imported.
 
 ## What Next?
 
