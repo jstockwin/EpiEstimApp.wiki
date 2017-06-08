@@ -17,7 +17,13 @@ You should fill in the correct separator and quote for your file.
 `1, 2, 3, 4` has a comma as a separator and no quote, whereas `"1";"2";"3";"4"` has a semicolon as a separator and uses double quotes.
 
 ### Choose the width of the sliding time window for R estimation
-Choose a width. (TODO - expand)
+Choose a width for the windows over which the reproduction number, R, will be estimated. From time `2` up to your maximum time, we estimate R over each window of this width.
+
+### Choose the prior for the mean
+A positive number giving the mean of the common prior distribution for all reproduction numbers.
+
+### Choose the prior for the standard deviation
+A positive number giving the standard deviation of the common prior distribution for all reproduction numbers.
 
 ## What Next?
 
