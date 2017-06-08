@@ -9,7 +9,9 @@
 ## Input Documentation
 
 ### Would you like to include SI uncertainty in your model?
-(TODO - description)
+ If you would like to include uncertainty, click yes. In this case, the mean and standard deviation of the serial interval distribution are each drawn from truncated normal distributions, with parameters which you will specify on the next page. 
+
+If you do not use uncertainty you will either use a parametric distribution for the SI, or upload your own file which specifies a non-parametric distribution.
 
 ## What Next?
 
