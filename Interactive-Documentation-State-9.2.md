@@ -9,6 +9,7 @@
 ## Input Documentation
 
 ### Choose serialIntervalData file to upload
+A vector of probabilities giving the discrete distribution of the serial interval, starting with the probability that the serial interval is zero (which must be 0), then the probability the serial interval is one, and so on.
 
 Choose a file to upload from your computer containing serial interval data. Accepted file types are comma-separated values (csv), tab-separated values (tsv), and plain text (txt) files. Please click here for a description of what your file should contain (TODO).
 
