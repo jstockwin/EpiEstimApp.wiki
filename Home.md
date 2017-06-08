@@ -8,8 +8,6 @@ This application estimates disease transmissibility from incidence time series a
 
 The authors request users to cite the original publication (TODO: Link) when referencing this tool, the format or results generated from it.
 
-http://shiny.jakestockwin.co.uk
-
 # Using TransmissibilityEstimator
 
 See our [documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Documentation) and [interactive documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation) pages.
