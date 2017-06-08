@@ -29,6 +29,11 @@ The posterior sample size to be drawn for R for each SI distribution sampled
 
 An optional integer used as a seed for the random number generator inside MCMC. Useful to get reproducible results. 
 
+### Choosing your own MCMC initial parameters
+If you'd click to specify initial MCMC parameters yourself, click the `click here` link underneath the seed input. You will then be given inputs for `param1` and `param2`. These are the initial values of the parameters to use for the SI distribution. For every distribution except lognormal, `param1` is the shape and `param2` is the scale. For lognormal, `param1` is the meanlog and `param2` is the sdlog.
+
+If these are not specified they are chosen automatically by the `init_MCMC_params` function of `EpiEstim`.
+
 ## What Next?
 
 Once you've filled in all your inputs as described above, click "Go" in the app.
