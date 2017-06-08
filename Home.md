@@ -2,15 +2,20 @@
 
 Please see the relevant sections below. Please note, we recommend that you collapse GitHub's automatic "Pages" sidebar on the right, and instead use our own sidebar to navigate through the wiki - there are a lot of pages that do not deserve to be in the navigation list!
 
-# About TransmissibiltyEsimator
+# About EpiEstimApp
 
 This application estimates disease transmissibility from incidence time series and time-censored serial interval data.
 
 The authors request users to cite the original publication (TODO: Link) when referencing this tool, the format or results generated from it.
 
-# Using TransmissibilityEstimator
+# Installing EpiEstimApp
+In `R`, install `devtools` if you have not already done so with `install.packages("devtools")`. After this you can run `devtools::install_github("jstockwin/EpiEstimApp")` to install the app.
 
-See our [documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Documentation) and [interactive documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation) pages.
+# Using EpiEstimApp
+
+Once installed, you can run the app with `EpiEstimApp::runEpiEstimApp()`. If you then open your web browser and browse to `localhost:3000` you'll be able to see the app.
+
+See our [interactive documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation) pages.
 
 # Issues
 
