@@ -9,13 +9,17 @@
 ## Input Documentation
 
 ### n1
-TODO
+A positive integer giving the size of the samples of the SI distributions to be drawn.
 ### n2
-TODO
+A positive integer giving the size of the sample drawn from the posterior distribution of R for each serial interval distribution considered. 
 ### Mean.SI, Std.Mean.SI, Min.Mean.SI and Max.Mean.SI
-TODO
+The mean, standard deviation, lower bound and upper bound respectively of the distribution from which mean serial intervals are drawn.
 ### Std.SI, Std.Std.SI, Min.Std.SI and Max.Std.SI
-TODO
+The mean, standard deviation, lower bound and upper bound respectively of the distribution from which standard deviation of the serial intervals are drawn.
+
+### Set a seed
+
+An optional integer used as a seed for the random number generator at the start of the function. Useful to get reproducible results. If the seed is left blank then a random seed will be chosen for you each time you click go, useful to see the variation over different runs.
 
 ## What Next?
 
