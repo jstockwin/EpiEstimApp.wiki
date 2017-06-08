@@ -9,6 +9,8 @@
 ## Input Documentation
 
 ### Choose serialIntervalData file to upload
+The data on dates of symptoms of pairs of infector/infected individuals to be used to estimate the serial interval distribution.
+
 Choose a file to upload from your computer containing serial interval data. Accepted file types are comma-separated values (csv), tab-separated values (tsv), and plain text (txt) files. Please click here for a description of what your file should contain (TODO).
 
 If your file has headers (i.e. the first row is not raw data), ensure you tick the `header` option.
@@ -16,6 +18,9 @@ If your file has headers (i.e. the first row is not raw data), ensure you tick t
 You should fill in the correct separator and quote for your file.
 `1, 2, 3, 4` has a comma as a separator and no quote, whereas `"1";"2";"3";"4"` has a semicolon as a separator and uses double quotes.
 
+### Set a seed
+
+An optional integer used as a seed for the random number generator at the start of the function. Useful to get reproducible results. 
 
 ## What Next?
 
