@@ -9,7 +9,7 @@
 ## Input Documentation
 
 ### Choose incidence data file to upload
-Choose a file to upload from your computer containing incidence data. Accepted file types are comma-separated values (csv), tab-separated values (tsv), and plain text (txt) files. Please click here for a description of what your file should contain (TODO).
+Choose a file to upload from your computer containing incidence data. Accepted file types are comma-separated values (csv), tab-separated values (tsv), and plain text (txt) files. Please [click here](https://github.com/jstockwin/EpiEstimApp/wiki/Datasets#incidence-data) for a description of what your file should contain.
 
 If your file has headers (i.e. the first row is not raw data), ensure you tick the `header` option.
 
