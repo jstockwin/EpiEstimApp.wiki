@@ -9,7 +9,7 @@
 ## Input Documentation
 
 ### Do you want to use exposure data to inform the SI
-(TODO - write description)
+If you have a file with data on person-to-person exposure to help inform the Serial Interval, or would like to use one of our pre-loaded files for this, click Yes. Otherwise, if you'd like to fit a parametric or non-parametric distribution to the Serial Interval (in the absence of useful data) then click No.
 
 ## What Next?
 
