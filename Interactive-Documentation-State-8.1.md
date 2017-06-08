@@ -10,7 +10,7 @@
 
 ### Choose your serial interval distribution
 
-Choose from the list of distributions.
+Choose from the list of distributions. The parametric distribution to use when estimating the serial interval from data on dates of symptoms of pairs of infector/infected individuals
 
 ## What Next?
 
