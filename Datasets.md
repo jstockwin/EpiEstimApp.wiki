@@ -15,7 +15,7 @@ Your incidence data should be a single column, with each row containing the numb
 5
 ```
 
-If you also have imported cases data, this should be of the same format. You need to make sure both datasets are of the same length. You MUST have at least one imported case in the first row. The number of imported cases in any row cannot exceed the total number of cases that you initially uploaded in your incidence data.
+If you also have imported cases data, the numbers of cases in the original incidence data file that are known to be imported must be uploaded as a separate data file. These data files must both be of the same format. You need to make sure both datasets are of the same length. You MUST have at least one imported case in the first row. The number of imported cases in any row cannot exceed the total number of cases that you initially uploaded in your incidence data.
 
 # Serial Interval Data (RAW)
 
