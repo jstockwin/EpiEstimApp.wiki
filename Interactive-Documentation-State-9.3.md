@@ -10,7 +10,7 @@
 
 ### Choose your SI.Distr dataset
 
-Select which dataset you'd like to use.
+Select which dataset you'd like to use. For a description of the possibilities please [click here](https://github.com/jstockwin/EpiEstimApp/wiki/Preloaded-Datasets#serial-interval-data).
 
 ## What Next?
 
