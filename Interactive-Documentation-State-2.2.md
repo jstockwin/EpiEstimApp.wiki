@@ -9,7 +9,7 @@
 ## Input Documentation
 
 ### Choose your datasets
-Choose from the list of pre-loaded datasets. (TODO - link to datasets page)
+Choose from the list of pre-loaded datasets. For a description of the possibilities please [click here](https://github.com/jstockwin/EpiEstimApp/wiki/Preloaded-Datasets#incidence-data).
 
 ### Choose the width of the sliding time window for R estimation
 Choose a width for the windows over which the reproduction number, R, will be estimated. From time `2` up to your maximum time, we estimate R over each window of this width.
