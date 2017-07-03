@@ -9,7 +9,7 @@
 ## Input Documentation
 
 ### Choose serialIntervalData file to upload
-Choose a file to upload from your computer containing serial interval data. Accepted file types are comma-separated values (csv), tab-separated values (tsv), and plain text (txt) files. Please [click here](https://github.com/jstockwin/EpiEstimApp/wiki/Datasets#serial-interval-data-sample) for a description of what your file should contain.
+Choose a file to upload from your computer containing serial interval data. Accepted file types are comma-separated values (csv), tab-separated values (tsv), and plain text (txt) files. Please [click here](https://github.com/jstockwin/EpiEstimApp/wiki/Uploading-your-own-data#serial-interval-data-sample) for a description of what your file should contain.
 
 If your file has headers (i.e. the first row is not raw data), ensure you tick the `header` option.
 
