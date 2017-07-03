@@ -40,7 +40,7 @@ EL,ER,SL,SR
 0,1,1,2                                                                         
 0,1,1,2  
 ```
-Again, headers are optional, and we could have included an additional `type` column, but this is computed automatically so is never necessary.
+Again, headers are optional (and you need to remember to tick the `header` option when uploading your file), and we could have included an additional `type` column, but this is computed automatically so is never necessary.
 
 # Serial Interval Data (SAMPLE)
 A matrix where each column gives one distribution of the serial interval to be explored. This generally comes from the output of running the RAW data through `MCMC` and then through `coarseDataTools`. We refer to the reader to the files [here](https://github.com/jstockwin/EpiEstimApp/tree/master/inst/app/datasets/SIPosteriorSamples) for examples, since they are typically quite large files.
