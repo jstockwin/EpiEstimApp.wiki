@@ -9,12 +9,12 @@
 ## Input Documentation
 
 ### Do you want to use exposure data to inform the SI
-If you have a file with data on person-to-person exposure to help inform the Serial Interval, or would like to use one of our pre-loaded files for this, click Yes. Otherwise, if you'd like to fit a parametric or non-parametric distribution to the Serial Interval (in the absence of useful data) then click No.
+If you have a file with data on person-to-person exposure to help inform the Serial Interval, or would like to use one of our pre-loaded files for this, click Individual patient data. Otherwise, if you'd like to fit a parametric or non-parametric distribution to the Serial Interval (in the absence of useful data) then click Distributional estimate.
 
 ## What Next?
 
 Once you've filled in all your inputs as described above, click "Next" in the app, and also click the relevant link below to move to the next page of the interactive documentation.
-- If you selected `No` [click here](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-6.2)  
-- If you selected `Yes` [click here](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-6.1)
+- If you selected `Distributional estimate` [click here](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-6.2)  
+- If you selected `Individual patient data` [click here](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-6.1)
 
 [<-- Click here to go back to the incidence data docs](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-1.1)
