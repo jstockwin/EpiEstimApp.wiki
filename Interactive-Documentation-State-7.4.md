@@ -1,6 +1,6 @@
 # Serial Interval Data
 
-[<-- Click here to go back a step](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-6.4)
+[<-- Click here to go back a step](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-6.2)
 
 ## What you should see
 
@@ -20,4 +20,4 @@ Positive real giving the standard deviation of the serial interval
 
 Once you've filled in all your inputs as described above, click "Go" in the app.
 
-[<-- Click here to go back a step](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-6.4)
+[<-- Click here to go back a step](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-6.2)
