@@ -15,10 +15,11 @@ Choose from the list of pre-loaded datasets. For a description of the possibilit
 Choose a width for the windows over which the reproduction number, R, will be estimated. From time `2` up to your maximum time, we estimate R over each window of this width.
 
 ### Choose the prior for the mean
-A positive number giving the mean of the common prior distribution for all reproduction numbers. The prior used is a gamma distribution.
+A positive number, namely the mean value of R in the prior (gamma) distribution.
 
 ### Choose the prior for the standard deviation
-A positive number giving the standard deviation of the common prior distribution for all reproduction numbers. The prior used is a gamma distribution.
+A positive number, namely the standard deviation of R in the prior (gamma) distribution.
+
 ## What Next?
 
 Once you've filled in all your inputs as described above, click "Next" in the app, and also [click here](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation-State-5.1) to move to the next page of the interactive documentation.
