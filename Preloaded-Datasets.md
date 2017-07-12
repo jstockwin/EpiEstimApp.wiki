@@ -6,7 +6,7 @@ A number of preloaded datasets are included in the EpiEstim web application to i
 ### H1N1 Pennsylvania 2009
 These data were taken from the first version of the package, EpiEstim 1.0.  For details, see the paper below.
 
-Cori A, Ferguson NM, Fraser C, Cauchemez S. A new framework and software to estimate time-varying reproduction numbers during epidemics. Am J Epidem. 2013;178: 1505-1512.
+**Cori A, Ferguson NM, Fraser C, Cauchemez S. 2013**. A new framework and software to estimate time-varying reproduction numbers during epidemics. *Am J Epidem* **178**: 1505-1512.
 
 ### H1N1 New York 2009
 These data underlie Figure 1 of the publication below.  Thanks to the authors for their permission to use the original data.
