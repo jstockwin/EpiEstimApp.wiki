@@ -20,6 +20,3 @@ See our [interactive documentation](https://github.com/jstockwin/Transmissibilit
 # Issues
 
 Please log issues in the [issue tracker](https://github.com/jstockwin/TransmissibilityEstimator/issues). The authors will try our best to respond to any queries!
-
-# Contributing
-TODO: Create contributing.md
