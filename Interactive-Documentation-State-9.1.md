@@ -23,7 +23,7 @@ A positive integer giving the burinin used in the MCMC when estimating the seria
 A positive integer corresponding to the thinning parameter. The MCMC Will be run for `burnin+n1*thin` iterations and then 1 in `thin` iterations will be recorded, after the burnin phase, leaving a sample size of `n1`.
 
 ### Choose n2
-The posterior sample size to be drawn for R for each SI distribution sampled
+The posterior sample size to be drawn for _R_ for each SI distribution sampled
 
 ### Set a seed (for MCMC)
 
