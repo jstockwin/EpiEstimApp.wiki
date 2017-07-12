@@ -15,7 +15,7 @@ In `R`, install `devtools` if you have not already done so with `install.package
 
 # Using EpiEstimApp
 
-Once installed, you can run the app with `EpiEstimApp::runEpiEstimApp()`. It should then open your web browser at the correct web address, but if not look for the `Listening on http:127.0.0.1:xxxx` in your R console and open that page.
+Once installed, you can run the app with `EpiEstimApp::runEpiEstimApp()`. It should then open your web browser at the correct web address, but if not look for the `Listening on http://127.0.0.1:xxxx` in your R console and open that page.
 
 See our [interactive documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation) pages.
 
