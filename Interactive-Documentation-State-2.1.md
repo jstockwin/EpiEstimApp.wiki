@@ -16,10 +16,10 @@ If your file has headers (i.e. the first row is not raw data), ensure you tick t
 ### Choose the width of the sliding time window for R estimation
 Choose a width for the windows over which the reproduction number, R, will be estimated. From time `2` up to the final time in the incidence data, we estimate R over windows of this width. The estimate of R takes the form of a gamma distribution.
 
-### Choose the prior for the mean
+### Choose the prior for the mean value of R
 A positive number, namely the mean value of R in the prior (gamma) distribution.
 
-### Choose the prior for the standard deviation
+### Choose the prior for the standard deviation value of R
 A positive number, namely the standard deviation of R in the prior (gamma) distribution.
 
 ## What Next?
