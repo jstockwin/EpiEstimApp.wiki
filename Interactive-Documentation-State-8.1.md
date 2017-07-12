@@ -12,6 +12,13 @@
 
 Choose from the list of distributions. The parametric distribution to use when estimating the serial interval from data on dates of symptoms of pairs of infector/infected individuals
 
+### Choose n2
+
+A positive integer giving the size of the sample drawn from the posterior distribution of R for each serial interval distribution considered.
+
+### Set a seed
+
+An optional integer used as a seed for the random number generator at the start of the function. Useful to get reproducible results. If the seed is left blank then a random seed will be chosen for you each time you click go, useful to see the variation over different runs.
 ## What Next?
 
 Once you've filled in all your inputs as described above, click "Go" in the app.
