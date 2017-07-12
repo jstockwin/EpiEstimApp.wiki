@@ -8,13 +8,9 @@
 
 ## Input Documentation
 
-### Mean.SI
+### Mean.SI and Std.SI
 
-Positive real giving the mean serial interval
-
-### Std.SI
-
-Positive real giving the standard deviation of the serial interval
+Positive real giving the mean and standard deviation for the serial interval distribution. An offset gamma distribution will be used here.
 
 ## What Next?
 
