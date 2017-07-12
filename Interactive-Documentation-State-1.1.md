@@ -10,8 +10,7 @@ This is the first page you will land on when loading the app. Wait for the progr
 
 ### Do you want to use pre-loaded incidence time series data or upload your own?
 Choose whether you'd like to upload your own incidence data, or use a pre-loaded dataset.
-
-(TODO - Expand? Link to description of incidence data)
+e data)
 
 ## What Next?
 
