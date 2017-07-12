@@ -10,7 +10,7 @@
 
 ### Mean.SI and Std.SI
 
-Positive real giving the mean and standard deviation for the serial interval distribution. An offset gamma distribution will be used here.
+Positive real giving the mean and standard deviation for the serial interval distribution. A gamma distribution will be used here.
 
 ## What Next?
 
