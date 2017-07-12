@@ -14,7 +14,7 @@ Choose from the list of distributions. The parametric distribution to use when e
 
 ### Choose n2
 
-A positive integer giving the size of the sample drawn from the posterior distribution of R for each serial interval distribution considered.
+A positive integer giving the size of the sample drawn from the posterior distribution of _R_ for each serial interval distribution considered.
 
 ### Set a seed
 
