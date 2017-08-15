@@ -12,7 +12,7 @@
 Choose from the list of pre-loaded datasets. For a description of the possibilities please [click here](https://github.com/jstockwin/EpiEstimApp/wiki/Preloaded-Datasets#incidence-data).
 
 ### Choose the width of the sliding time window for R estimation
-Choose a width for the windows over which the reproduction number, _R_, will be estimated. From time `2` up to your maximum time, we estimate _R_ over each window of this width.
+Choose a width for the windows over which the reproduction number, _R_, will be estimated. From time `2` up to the maximum time in the incidence data, _R_ is estimated over each window of this width.
 
 ### Choose the prior for the mean of _R_
 A positive number, namely the mean value of _R_ in the prior (gamma) distribution.
