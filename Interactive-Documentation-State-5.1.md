@@ -9,7 +9,7 @@
 ## Input Documentation
 
 ### Do you want to use exposure data or a distribution to inform the SI?
-If you have a file with data on the timings of symptom appearances in donor/recipient pairs to help inform the Serial Interval, or would like to use one of our pre-loaded files for this, click Individual patient data. Otherwise, if you'd like to fit a parametric or non-parametric distribution to the Serial Interval (in the absence of useful data) then click Distributional estimate.
+If you have a file with data on the timings of symptom appearances in donor/recipient pairs to help inform the Serial Interval, or would like to use one of our pre-loaded files for this, click Individual Patient Data. Otherwise, if you would like to provide a parametric or non-parametric distribution of the Serial Interval (in the absence of patient-level data) then click Distributional Estimate.
 
 ## What Next?
 
