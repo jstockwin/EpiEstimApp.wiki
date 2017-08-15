@@ -8,7 +8,7 @@
 
 ## Input Documentation
 
-### Do you have raw exposure data or a SI posterior sample to upload?
+### Do you have raw exposure data or distributional estimate of the serial interval length to upload?
 This depends on what kind of data you have.
 
 If you have data on the dates of symptoms of pairs of infector/infected individuals which you would like to use to estimate the serial interval distribution, then choose "raw exposure data".
