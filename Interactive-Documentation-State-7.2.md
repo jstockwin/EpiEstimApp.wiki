@@ -11,7 +11,7 @@
 ### Do you have raw exposure data or distributional estimate of the serial interval length to upload?
 This depends on what kind of data you have.
 
-If you have data on the dates of symptoms of pairs of infector/infected individuals which you would like to use to estimate the serial interval distribution, then choose "raw exposure data".
+If you have data on the dates of symptom appearances in pairs of infector/infectee individuals which you would like to use to estimate the serial interval distribution, then choose "raw exposure data".
 
 If you have a matrix where each column gives one distribution of the serial interval to be explored click "SI Posterior Sample". 
 
