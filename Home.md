@@ -8,7 +8,7 @@ This application estimates disease transmissibility from incidence time series a
 
 The authors request users to cite the original publication when referencing this tool, the format or results generated from it.
 
-Thompson RN, Stockwin JE, van Gaalen RD, Polonsky JA, DeMarsh A et al. EpiEstim 2: An improved tool for estimating serial intervals and time-varying reproduction numbers during infection disease outbreaks. Submitted (2017).
+Thompson RN, Stockwin JE, van Gaalen RD, Polonsky JA, et al. EpiEstim 2: An improved tool for estimating serial intervals and time-varying reproduction numbers during infection disease outbreaks. Submitted (2017).
 
 # Installing EpiEstimApp
 In `R`, install `devtools` if you have not already done so with `install.packages("devtools")`. After this you can run `devtools::install_github("jstockwin/EpiEstimApp")` to install the app.
