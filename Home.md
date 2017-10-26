@@ -4,7 +4,7 @@ Please see the relevant sections below. Please note, we recommend that you colla
 
 # About EpiEstimApp
 
-This application estimates disease transmissibility from incidence time series and time-censored serial interval data.
+This application estimates disease transmissibility from incidence time series and time-censored serial interval data. Our plan is to host the application online so it can be used directly without the user requiring R software locally. For now, the application can be used by downloading `R` and following the very simple instructions below.
 
 The authors request users to cite the original publication when referencing this tool, the format or results generated from it.
 
