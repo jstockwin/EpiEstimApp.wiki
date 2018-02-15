@@ -1,6 +1,8 @@
 # Welcome to the online documentation for the EpiEstim App!
 
-COMING SOON! Soon we expect the link www.epiestim.robin-thompson.co.uk to direct you to an online software interface where you can run EpiEstim App online. Currently it is necessary to download R and launch the application - however this is very easy to do and can be completed in a few easy steps, described below.
+COMING SOON! In due course, the link www.epiestim.robin-thompson.co.uk will direct you to an online software interface where you can run EpiEstim App immediately and entirely online. 
+
+Currently, however, it is necessary to download R and launch the application manually - however this is very easy to do and can be completed in a few easy steps, which we describe here!
 
 Please see the relevant sections below. Please note, we recommend that you collapse GitHub's automatic "Pages" sidebar on the right, and instead use our own sidebar to navigate through the wiki - there are a lot of pages that do not deserve to be in the navigation list!
 
