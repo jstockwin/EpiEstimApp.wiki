@@ -4,8 +4,6 @@ COMING SOON! In due course, the link www.epiestim.robin-thompson.co.uk will dire
 
 Currently, however, it is necessary to download R and launch the application manually - this is very easy to do and can be completed in a few easy steps, which we describe here.
 
-Please see the relevant sections below. Please note, we recommend that you collapse GitHub's automatic "Pages" sidebar on the right, and instead use our own sidebar to navigate through the wiki - there are a lot of pages that do not deserve to be in the navigation list!
-
 # About EpiEstimApp
 
 This application estimates disease transmissibility from incidence time series and time-censored serial interval data. Our plan is to host the application online so it can be used directly without the user requiring `R` software locally. For now, however, the application can be used by downloading `R` from http://cran.us.r-project.org and following the very simple instructions below.
