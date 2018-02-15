@@ -1,6 +1,6 @@
 # Welcome to the online documentation for EpiEstim App!
 
-EpiEstim App can be used to estimate disease transmissibility during an outbreak from incidence time series and information about the serial interval.
+EpiEstim App can be used to estimate disease transmissibility during an infectious disease outbreak from incidence time series and information about the serial interval.
 
 COMING SOON! In due course, the link www.epiestim.robin-thompson.co.uk will direct you to an online software interface where you can run EpiEstim App immediately and entirely online. 
 
