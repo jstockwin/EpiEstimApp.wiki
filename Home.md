@@ -20,12 +20,6 @@ Currently, however, it is necessary to download R and launch the application man
 
 For help using EpiEstim App, see our [interactive documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation) pages.  Sample data for use with EpiEstim App can be found with the publication below.
 
-# Reference
-
-The authors request users to cite the original publication when referencing EpiEstim App, the format or results generated from it.
-
-Thompson RN, Stockwin JE, van Gaalen RD, Polonsky JA, et al. An improved tool for estimating serial intervals and time-varying reproduction numbers during infection disease outbreaks. Submitted (2017).
-
 # Issues
 
 If you have any issues, please contact robin.thompson@chch.ox.ac.uk
