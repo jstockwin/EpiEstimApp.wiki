@@ -12,7 +12,7 @@ Currently, however, it is necessary to download R and launch the application man
 
 2. In `R`, install `devtools` using the command `install.packages("devtools")`.
 
-3. In `R`, install the app using the command `devtools::install_github("jstockwin/EpiEstimApp")`.
+3. In `R`, install the app using the command `devtools::install_github("jstockwin/EpiEstimApp", ref = "recon-update", force = TRUE)`.
 
 4. In 'R', run EpiEstim App using the command `EpiEstimApp::runEpiEstimApp()`. The app should then open in a web browser automatically, but if this does not happen then look for `Listening on http://127.0.0.1:xxxx` in your R console and open that page in a web browser manually.
 
