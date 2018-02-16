@@ -1,13 +1,48 @@
-In our manuscript (cited at the bottom of this page), we build figures using R code.  Here we provide example R code for the first figure in the paper.
+In our manuscript (cited at the bottom of this page), we build figures using R code.  As an example of how this can be done, here we provide example R code for the first figure in that paper.
 
-First, save the files 'dataset1.txt' and 'XXX' - both available with the paper - on your computer, and navigate in R to that folder using XXX.
+Downloading the EpiEstim package
 
-Then type in the following in R:
+First, download the EpiEstim `R' package by typing in the following in R:
 
-XXX Commented code XXX
-
-First download EpiEstim
-
+library(devtools)
+devtools::install_github("nickreich/coarseDataTools", ref = "hackout3", force = TRUE)
+library(coarseDataTools)
+library(MCMCpack)
 devtools::install_github('annecori/EpiEstim', ref = "recon-update", force = TRUE)
+library(EpiEstim)
 
-ETC
+
+Loading the data and estimating the reproduction number
+
+Now, save the files 'dataset1.txt' and 'XXX' - both available with the paper - on your computer, and navigate in R to that folder using XXX.
+
+setwd('INSERT FILE PATH HERE')
+disease_incidence_data <- read.csv("DataS1.csv", header = FALSE)
+serial_interval_data <- read.csv("DataS1.csv", header = FALSE)
+
+Set the column names of the serial interval data and convert the serial interval data into a data frame (IS THIS NEEDED?)
+
+names <- c("EL", "ER", "SL", "SR")
+colnames(serial_interval_data) <- names
+serial_interval_data <- as.data.frame(serial_interval_data)
+Now call the EpiEstim function that estimates R using the data.
+
+R_estimate <- EstimateR(disease_incidence_data, method="SIFromData", T.Start=2:9, T.End=7:14, n1 = 500, n2 = 100, seed = 1, MCMC.control=list(init.pars=NULL, burnin=3000, thin=10, seed=1), SI.Data = serial_interval_data, SI.parametricDistr = "off1G", plot=TRUE)
+The terms and parameters we have included here are as follows:
+
+method="SIFromData":  This tells EpiEstim that the serial interval data that we are inputting consists of interval-censored data describing timings of symptom appearance in known infector-recipient pairs
+
+T.Start=2:9: This is vector taking values 2,3,...,9, which are the start times of the intervals in which R is estimated
+T.End=7:14: The equivalent vector but with end times of the intervals in which R is estimated
+serial_interval_data <- as.data.frame(serial_interval_data)
+n1 = 500: XXX
+n2 = 100: XXX
+seed = 1
+MCMC.control=list(init.pars=NULL, burnin=3000, thin=10, seed=1)
+SI.Data = serial_interval_data
+SI.parametricDistr = "off1G"
+plot=TRUE:This tells EpiEstim that we want a plot of our results
+The output is then the resulting estimates of the reproduction number throughout the outbreak, which should look like this:
+
+DATA FIG
+
