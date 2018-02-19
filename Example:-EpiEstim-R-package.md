@@ -21,7 +21,7 @@ Now, save the files 'DataS1.csv' and 'DataS2.csv' - both available with the pape
 Now load the data files by typing
 
 `disease_incidence_data <- read.csv("DataS1.csv", header = FALSE)`<br/>
-`serial_interval_data <- read.csv("DataS1.csv", header = FALSE)`
+`serial_interval_data <- read.csv("DataS2.csv", header = FALSE)`
 
 Set the column names of the serial interval data and convert the serial interval data into a data frame
 
