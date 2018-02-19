@@ -5,10 +5,15 @@ In our manuscript (cited at the bottom of this page), analyses are conducted usi
 First, download the EpiEstim `R' package by typing in the following in R:
 
 `library(devtools)`
+
 `devtools::install_github("nickreich/coarseDataTools", ref = "hackout3", force = TRUE)`
+
 `library(coarseDataTools)`
+
 `library(MCMCpack)`
+
 `devtools::install_github('annecori/EpiEstim', ref = "recon-update", force = TRUE)`
+
 `library(EpiEstim)`
 
 
