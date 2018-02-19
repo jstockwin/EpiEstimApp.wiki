@@ -56,5 +56,7 @@ The terms and parameters we have included here are as follows:
 
 * plot=TRUE: This tells EpiEstim that we wish to see a plot of our results.
 
-## The output of the above code is then the resulting estimates of the reproduction number throughout the outbreak, which should look like this:
+## Output
+
+The output of the above code is then the resulting estimates of the reproduction number throughout the outbreak, which should look like this:
 
