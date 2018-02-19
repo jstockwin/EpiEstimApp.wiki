@@ -4,11 +4,11 @@ In our manuscript (cited at the bottom of this page), analyses are conducted usi
 
 First, download the EpiEstim `R' package by typing in the following in R:
 
-`library(devtools)`
-`devtools::install_github("nickreich/coarseDataTools", ref = "hackout3", force = TRUE)`
-`library(coarseDataTools)`
-`library(MCMCpack)`
-`devtools::install_github('annecori/EpiEstim', ref = "recon-update", force = TRUE)`
+`library(devtools)`<br/>
+`devtools::install_github("nickreich/coarseDataTools", ref = "hackout3", force = TRUE)`<br/>
+`library(coarseDataTools)`<br/>
+`library(MCMCpack)`<br/>
+`devtools::install_github('annecori/EpiEstim', ref = "recon-update", force = TRUE)`<br/>
 `library(EpiEstim)`
 
 
@@ -45,4 +45,3 @@ plot=TRUE:This tells EpiEstim that we want a plot of our results
 The output is then the resulting estimates of the reproduction number throughout the outbreak, which should look like this:
 
 DATA FIG
-
