@@ -16,22 +16,22 @@ First, download the EpiEstim `R' package by typing in the following in R:
 
 Now, save the files 'DataS1.csv' and 'DataS2.csv' - both available with the paper - on your computer, and navigate in R to that folder by typing
 
-`setwd('INSERT FILE PATH HERE')
+`setwd('INSERT FILE PATH HERE')`
 
 Now load the data files by typing
 
-`disease_incidence_data <- read.csv("DataS1.csv", header = FALSE)<br/>
-`serial_interval_data <- read.csv("DataS1.csv", header = FALSE)
+`disease_incidence_data <- read.csv("DataS1.csv", header = FALSE)`<br/>
+`serial_interval_data <- read.csv("DataS1.csv", header = FALSE)`
 
 Set the column names of the serial interval data and convert the serial interval data into a data frame
 
-`names <- c("EL", "ER", "SL", "SR")<br/>
-`colnames(serial_interval_data) <- names<br/>
-`serial_interval_data <- as.data.frame(serial_interval_data)<br/>
+`names <- c("EL", "ER", "SL", "SR")`<br/>
+`colnames(serial_interval_data) <- names`<br/>
+`serial_interval_data <- as.data.frame(serial_interval_data)`<br/>
 
 Now call the EpiEstim function that estimates R using the data.
 
-`R_estimate <- EstimateR(disease_incidence_data, method="SIFromData", T.Start=2:9, T.End=7:14, n1 = 500, n2 = 100, seed = 1, MCMC.control=list(init.pars=NULL, burnin=3000, thin=10, seed=1), SI.Data = serial_interval_data, SI.parametricDistr = "off1G", plot=TRUE)
+`R_estimate <- EstimateR(disease_incidence_data, method="SIFromData", T.Start=2:9, T.End=7:14, n1 = 500, n2 = 100, seed = 1, MCMC.control=list(init.pars=NULL, burnin=3000, thin=10, seed=1), SI.Data = serial_interval_data, SI.parametricDistr = "off1G", plot=TRUE)`
 
 The terms and parameters we have included here are as follows:
 
