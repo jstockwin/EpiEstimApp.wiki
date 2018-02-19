@@ -35,24 +35,24 @@ Now call the EpiEstim function that estimates R using the data.
 
 The terms and parameters we have included here are as follows:
 
-* method="SIFromData":  This tells EpiEstim that the serial interval data that we are inputting consists of interval-censored data describing timings of symptom appearance in known infector-recipient pairs
+* method="SIFromData":  This tells EpiEstim that the serial interval data that we are inputting consists of interval-censored data describing timings of symptom appearance in known infector-recipient pairs.
 
-* T.Start=2:9: This is a vector taking values 2,3,...,9, which are the start times of the intervals in which the reproduction number is estimated
+* T.Start=2:9: This is a vector taking values 2,3,...,9, which are the start times of the intervals in which the reproduction number is estimated.
 
 * T.End=7:14: The equivalent vector but with end times of the intervals in which R is estimated
-* serial_interval_data <- as.data.frame(serial_interval_data)
+* serial_interval_data <- as.data.frame(serial_interval_data).
 
-* n1 = 500, n2 = 100: These parameters determine
+* n1 = 500, n2 = 100: These parameters determine the number of steps in the MCMC estimation of the serial interval, and the number of estimates to be drawn from those estimates in building an estimate of the reproduction number.
 
-* seed = 1: This sets a seed for , so that results are reproducible exactly
+* seed = 1: This sets a seed used for the reproduction number estimation, so that results are reproducible exactly.
 
-* MCMC.control=list(init.pars=NULL, burnin=3000, thin=10, seed=1): This sets the parameters for the MCMC estimation of the serial interval
+* MCMC.control=list(init.pars=NULL, burnin=3000, thin=10, seed=1): This sets the parameters for the MCMC estimation of the serial interval.
 
-* SI.Data = serial_interval_data: This tells R which data frame contains the serial interval data
+* SI.Data = serial_interval_data: This tells R which data frame contains the serial interval data.
 
-* SI.parametricDistr = "off1G": This specifies a gamma distribution offset by one day for the serial interval
+* SI.parametricDistr = "off1G": This specifies a gamma distribution offset by one day for the serial interval.
 
-* plot=TRUE: This tells EpiEstim that we want a plot of our results
+* plot=TRUE: This tells EpiEstim that we wish to see a plot of our results.
 
 The output is then the resulting estimates of the reproduction number throughout the outbreak, which should look like this:
 
