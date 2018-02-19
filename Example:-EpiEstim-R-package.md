@@ -1,15 +1,15 @@
 In our manuscript (cited at the bottom of this page), analyses are conducted using the EpiEstim R software package.  As an example of how this can be done, here we provide example R code for conducting the analysis in Fig. 2 of that paper.
 
-# Downloading the EpiEstim package
+## Downloading the EpiEstim package
 
 First, download the EpiEstim `R' package by typing in the following in R:
 
-library(devtools)
-devtools::install_github("nickreich/coarseDataTools", ref = "hackout3", force = TRUE)
-library(coarseDataTools)
-library(MCMCpack)
-devtools::install_github('annecori/EpiEstim', ref = "recon-update", force = TRUE)
-library(EpiEstim)
+`library(devtools)`
+`devtools::install_github("nickreich/coarseDataTools", ref = "hackout3", force = TRUE)`
+`library(coarseDataTools)`
+`library(MCMCpack)`
+`devtools::install_github('annecori/EpiEstim', ref = "recon-update", force = TRUE)`
+`library(EpiEstim)`
 
 
 Loading the data and estimating the reproduction number
