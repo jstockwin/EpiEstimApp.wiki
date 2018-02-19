@@ -1,4 +1,4 @@
-In our manuscript (cited at the bottom of this page), analyses are conducted using the EpiEstim R software package.  As an example of how this can be done, here we provide example R code for conducting the analysis in Fig. 2 of that paper.
+In our manuscript (cited at the bottom of this page), analyses are conducted using the EpiEstim R software package.  As an example of how this can be done, here we provide example R code for conducting the analysis underlying Fig. 2 of that paper.
 
 ## Downloading the EpiEstim package
 
