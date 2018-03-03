@@ -5,7 +5,9 @@ In our manuscript (cited at the bottom of this page), analyses are conducted usi
 First, download the EpiEstim `R' package by typing in the following in R:
 
 ```
-devtools::install_github("annecori/EpiEstim", force = TRUE)
+install.packages("devtools")
+library(devtools)
+install_github("annecori/EpiEstim", force = TRUE)
 library(EpiEstim)
 ```
 
