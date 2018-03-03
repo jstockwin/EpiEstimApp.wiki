@@ -6,10 +6,10 @@ First, download the EpiEstim `R' package by typing in the following in R:
 
 ```
 library(devtools)
-devtools::install_github("nickreich/coarseDataTools", force = TRUE)
+devtools::install_github("nickreich/coarseDataTools", ref = "hackout3", force = TRUE)
 library(coarseDataTools)
 library(MCMCpack)
-devtools::install_github('annecori/EpiEstim', force = TRUE)
+devtools::install_github("annecori/EpiEstim", force = TRUE)
 library(EpiEstim)
 ```
 
