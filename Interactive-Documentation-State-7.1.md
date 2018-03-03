@@ -8,7 +8,7 @@
 
 ## Input Documentation
 
-### Choose your datasets
+### Choose your dataset
 Choose from the list of pre-loaded datasets. For a description of the possibilities please [click here](https://github.com/jstockwin/EpiEstimApp/wiki/Preloaded-Datasets#serial-interval-data).
 
 ## What Next?
