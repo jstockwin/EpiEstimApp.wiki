@@ -8,7 +8,7 @@
 
 ## Input Documentation
 
-### Mean.SI and Std.SI
+### mean_si and std_si
 
 Positive real giving the mean and standard deviation for the serial interval distribution. A gamma distribution will be used here.
 

@@ -6,10 +6,10 @@ First, download the EpiEstim `R' package by typing in the following in R:
 
 ```
 library(devtools)
-devtools::install_github("nickreich/coarseDataTools", ref = "hackout3", force = TRUE)
+devtools::install_github("nickreich/coarseDataTools", force = TRUE)
 library(coarseDataTools)
 library(MCMCpack)
-devtools::install_github('annecori/EpiEstim', ref = "recon-update", force = TRUE)
+devtools::install_github('annecori/EpiEstim', force = TRUE)
 library(EpiEstim)
 ```
 
@@ -21,18 +21,26 @@ Now, save the files 'DataS1.csv' and 'DataS2.csv' - both available with the pape
 
 Now load the data files by typing
 
-`disease_incidence_data <- read.csv("DataS1.csv", header = FALSE)`<br/>
-`serial_interval_data <- read.csv("DataS2.csv", header = FALSE)`
+```
+disease_incidence_data <- read.csv("DataS1.csv", header = FALSE)
+serial_interval_data <- read.csv("DataS2.csv", header = FALSE)
+```
 
 Set the column names of the serial interval data and convert the serial interval data into a data frame
 
-`names <- c("EL", "ER", "SL", "SR")`<br/>
-`colnames(serial_interval_data) <- names`<br/>
-`serial_interval_data <- as.data.frame(serial_interval_data)`<br/>
+```
+names <- c("EL", "ER", "SL", "SR")
+colnames(serial_interval_data) <- names
+serial_interval_data <- as.data.frame(serial_interval_data)
+```
 
 Now call the EpiEstim function that estimates R using the data.
 
-`R_estimate <- EstimateR(disease_incidence_data, si_data = serial_interval_data, method="si_from_data", config=list(t_start=2:9, t_end=7:14, n1 = 500, n2 = 100, seed = 1, mcmc_control=list(init.pars=NULL, burnin=3000, thin=10, seed=1), si_parametric_distr = "off1G", plot=TRUE))`
+```
+R_estimate <- EstimateR(disease_incidence_data, si_data = serial_interval_data, method="si_from_data",
+                        config=list(t_start=2:9, t_end=7:14, n1 = 500, n2 = 100, seed = 1, mcmc_control=list(init.pars=NULL, burnin=3000, thin=10, seed=1), si_parametric_distr = "off1G", plot=TRUE)
+                        )
+```
 
 The terms and parameters we have included here are as follows:
 

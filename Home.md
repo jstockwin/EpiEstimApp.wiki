@@ -2,7 +2,7 @@
 
 EpiEstim App can be used to estimate disease transmissibility during an infectious disease outbreak from incidence time series and information about the serial interval.
 
-COMING SOON! In due course, a link will be provided here that will direct you to an online software interface where you can run EpiEstim App immediately and entirely online. 
+COMING SOON! In due course, a link will be provided here that will direct you to an online software interface where you can run EpiEstim App immediately and entirely online.
 
 Currently, however, it is necessary to download R and launch the application manually - this is very easy to do and can be completed in a few easy steps, which we describe here.
 
@@ -14,7 +14,7 @@ Currently, however, it is necessary to download R and launch the application man
 
 3. In `R`, install the app using the command `devtools::install_github("jstockwin/EpiEstimApp", force = TRUE)`.
 
-4. In 'R', run EpiEstim App using the command `EpiEstimApp::runEpiEstimApp()`. The app should then open in a web browser automatically, but if this does not happen then look for `Listening on http://127.0.0.1:xxxx` in your R console and open that page in a web browser manually.
+4. In `R`, run EpiEstim App using the command `EpiEstimApp::runEpiEstimApp()`. The app should then open in a web browser automatically, but if this does not happen then look for `Listening on http://127.0.0.1:xxxx` in your R console and open that page in a web browser manually.
 
 # Documentation
 

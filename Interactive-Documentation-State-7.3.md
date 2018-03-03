@@ -11,10 +11,10 @@
 ### n1
 A positive integer giving the size of the samples of the SI distributions to be drawn.
 ### n2
-A positive integer giving the size of the sample drawn from the posterior distribution of _R_ for each serial interval distribution considered. 
-### Mean.SI, Std.Mean.SI, Min.Mean.SI and Max.Mean.SI
+A positive integer giving the size of the sample drawn from the posterior distribution of _R_ for each serial interval distribution considered.
+### mean_si, std_mean_si, min_mean_si and max_mean_si
 The mean, standard deviation, lower bound and upper bound respectively of the distribution from which mean serial intervals are drawn. The mean of the serial interval is drawn from a truncated normal distribution with these parameters.
-### Std.SI, Std.Std.SI, Min.Std.SI and Max.Std.SI
+### std_si, std_std_si, min_std_si and max_std_si
 The mean, standard deviation, lower bound and upper bound respectively of the distribution from which standard deviation of the serial intervals are drawn. The standard deviation of the serial interval is drawn from a truncated normal distribution with these parameters.
 
 ### Set a seed
