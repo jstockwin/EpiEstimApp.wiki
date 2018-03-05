@@ -10,6 +10,23 @@ First save the files 'DataS1.csv' and 'DataS2.csv' - both available with our pap
 
 Once you have opened the App, you should see the following:
 
-Click XXX
+APP FIG 1.
+
+Since we wish to upload incidence data, select "Own data" and then click next.  You will then see this:
+
+APP FIG 2.
+
+Click "Browse..." and navigate to the file 'DataS1.csv' on your computer. Change the slider that sets the sliding time window to "6", and then click next. This then leads to:
+
+APP FIG 3.
+
+Ensure that "No" is selected, and click next again, leading to:
+
+APP FIG 4
+
+Since we wish to upload data from patients in known chains of transmission, click patient data and then 
+
+
+
 
 Now XXX
