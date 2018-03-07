@@ -24,7 +24,28 @@ Ensure that "No" is selected, and click next again, leading to:
 
 APP FIG 4
 
-Since we wish to upload data from patients in known chains of transmission, click patient data and then 
+Since we wish to upload data from patients in known chains of transmission, click "Patient Data" and then click next. You arrive at
+
+APP FIG 5
+
+We will upload our own file, so click "Own Data" and then next:
+
+APP FIG 6
+
+The data are from patients in known transmission chains, so click "Patient data" followed by next.
+
+APP FIG 7
+
+Now click "Browse..." and navigate to 'DataS2.csv' on your computer.  Click next.
+
+APP FIG 8
+
+Choose to conduct the analysis using an Offset Gamma distribution by selecting 'Offset Gamma', and then click "Go".  EpiEstim is now running, which could take a couple of minutes.  After that, the results of the analysis should appear, which will look something like this:
+
+APP FIG 9
+
+You have now produced results using the EpiEstim App!
+
 
 
 
