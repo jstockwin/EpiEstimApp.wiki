@@ -15,7 +15,9 @@ library(EpiEstim)
 
 Now, save the files 'DataS1.csv' and 'DataS2.csv' - both available with the paper - on your computer, and navigate in R to that folder by typing
 
-`setwd('INSERT FILE PATH HERE')`
+```
+setwd('INSERT FILE PATH HERE')
+```
 
 Now load the data files by typing
 
