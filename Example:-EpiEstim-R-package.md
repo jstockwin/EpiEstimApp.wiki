@@ -2,7 +2,7 @@ In our manuscript (cited at the bottom of this page), analyses are conducted usi
 
 ## Downloading the EpiEstim package
 
-First, download the EpiEstim `R' package by typing in the following in R:
+First, download the EpiEstim R package by typing in the following in R:
 
 ```
 install.packages("devtools")
