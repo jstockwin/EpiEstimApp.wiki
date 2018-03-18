@@ -18,7 +18,7 @@ Currently, however, it is necessary to download R and launch the application man
 
 # Examples
 
-As described in the paper (see reference at the bottom of this page), we have put together examples that can be used to reproduce the analysis in Figure 2 of the paper. To do this using the easy-to-use app, click here.  To do this using R code, please click [here](https://github.com/jstockwin/EpiEstimApp/wiki/Example:-EpiEstim-R-package).
+As described in the paper (see reference at the bottom of this page), we have put together examples that can be used to reproduce the analysis in Figure 2 of the paper. To do this using the easy-to-use app, click [here](https://github.com/jstockwin/EpiEstimApp/wiki/Example:-EpiEstimApp).  To do this using R code, please click [here](https://github.com/jstockwin/EpiEstimApp/wiki/Example:-EpiEstim-R-package).
 
 # Documentation
 
