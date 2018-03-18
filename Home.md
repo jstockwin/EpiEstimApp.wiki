@@ -16,6 +16,10 @@ Currently, however, it is necessary to download R and launch the application man
 
 4. In `R`, run EpiEstim App using the command `EpiEstimApp::runEpiEstimApp()`. The app should then open in a web browser automatically, but if this does not happen then look for `Listening on http://127.0.0.1:xxxx` in your R console and open that page in a web browser manually.
 
+# Examples
+
+As described in the paper (see reference at the bottom of this page), we have put together examples that can be used to reproduce the analysis in Figure 2 of the paper. To do this using the easy-to-use app, click here.  To do this using R code, please click here.
+
 # Documentation
 
 For help using EpiEstim App, see our [interactive documentation](https://github.com/jstockwin/TransmissibilityEstimator/wiki/Interactive-Documentation) pages.  Sample data for use with EpiEstim App can be found with the publication below.
