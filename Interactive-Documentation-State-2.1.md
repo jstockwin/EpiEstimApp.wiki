@@ -13,7 +13,7 @@ Choose a `.csv` file to upload from your computer containing incidence data. Ple
 
 If your file has headers (i.e. the first row is not the first entry of the incidence data), ensure you tick the `header` option.
 
-### Choose the length of the sliding time window, _W_, over which _R_ is estimated
+### Choose the length of the sliding time window, τ, over which _R_ is estimated
 Choose a width for the windows over which the reproduction number, _R_, will be estimated. From the second timepoint up to the final time in the incidence data, we estimate _R_ over windows of this width. The estimated distribution of _R_ is a gamma distribution.
 
 ### Choose the prior mean value for _R_
