@@ -4,7 +4,7 @@ EpiEstim App can be used to estimate disease transmissibility during an infectio
 
 Our online software interface for running EpiEstim App immediately and entirely online is now here!  https://shiny.dide.imperial.ac.uk/epiestim/
 
-Currently, however, it is necessary to download R and launch the application manually - this is very easy to do and can be completed in a few easy steps, which we describe here.
+It is also possible to download R and launch the application manually - this is very easy to do and can be completed in a few easy steps, which we describe here.
 
 # Getting started
 
